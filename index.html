@@ -3,22 +3,43 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Penpot plugin example</title>
+    <title>Panpipes</title>
   </head>
   <body>
-    <p>Penpot plugin starter template</p>
+    <details id="settings-section" open>
+      <summary style="cursor: pointer; font-weight: bold; margin-bottom: 1rem;">Settings</summary>
+      <div id="settings-content">
+        <div>
+          <label for="endpoint-url">Endpoint URL:</label>
+          <input type="url" id="endpoint-url" placeholder="https://api.openai.com/v1" />
+          <span id="endpoint-status" style="margin-left: 0.5rem; font-size: 0.9em;"></span>
+        </div>
+        <div>
+          <label for="api-key">API Key (optional):</label>
+          <input type="password" id="api-key" placeholder="sk-..." />
+        </div>
+        <div>
+          <label for="model">Model:</label>
+          <div style="display: flex; gap: 0.5rem;">
+            <select id="model" style="flex: 1;">
+              <option value="">Select a model...</option>
+            </select>
+            <button type="button" id="fetch-models" style="flex: none;" disabled>Fetch Models</button>
+          </div>
+          <div id="model-status" style="margin-top: 0.5rem; font-size: 0.9em;"></div>
+        </div>
+      </div>
+    </details>
 
-    <p>
-      Checkout the
-      <a target="_blank" href="https://help.penpot.app/plugins/"
-        >documentation</a
-      >
-      to get started.
-    </p>
+    <div>
+      <textarea id="text-input" rows="4" placeholder="Enter your text prompt here..."></textarea>
+    </div>
 
-    <button type="button" data-appearance="primary" data-handler="create-text">
-      Create text
+    <button type="button" data-appearance="primary" id="generate-image" disabled>
+      Generate Image
     </button>
+
+    <div id="image-output"></div>
 
     <script type="module" src="/src/main.ts"></script>
   </body>
