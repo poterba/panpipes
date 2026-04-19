@@ -8,3 +8,97 @@ body {
 p {
   margin-block-end: 0.75rem;
 }
+
+div {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  /* font-weight: bold; */
+}
+
+input, select, textarea, button {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+button {
+  background-color: #007acc;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+
+button:hover:not(:disabled) {
+  background-color: #005aa3;
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+#fetch-models {
+  width: auto;
+  margin-left: 0.5rem;
+}
+
+#image-output img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+details {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+details.invalid {
+  border-color: #dc3545;
+  background-color: #f8d7da;
+}
+
+details.valid {
+  border-color: #28a745;
+  background-color: #d4edda;
+}
+
+summary {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary::after {
+  content: " ▼";
+  float: right;
+}
+
+details[open] summary::after {
+  content: " ▲";
+}
+
+#model-status {
+  font-weight: normal;
+  min-height: 1.2em;
+  font-size: 0.9em;
+  padding: 0.25rem 0;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
